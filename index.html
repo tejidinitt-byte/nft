@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | NFT preview card component</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="card">
+    <a class="card__image" href="#" aria-label="View NFT details">
+      <img src="./images/image-equilibrium.jpg" alt="Equilibrium NFT artwork">
+      <button class="card__view-button" aria-label="View artwork">
+        <img src="./images/icon-view.svg" alt="View icon">
+      </button>
+    </a>
+
+    <div class="card__content">
+      <h1 class="card__title">Equilibrium #3429</h1>
+      <p class="card__description">Our Equilibrium collection promotes balance and calm.</p>
+
+      <div class="card__stats">
+        <div class="card__stat">
+          <img src="./images/icon-ethereum.svg" alt="Ethereum icon">
+          <strong>0.041 ETH</strong>
+        </div>
+        <div class="card__stat">
+          <img src="./images/icon-clock.svg" alt="Clock icon">
+          <span>3 days left</span>
+        </div>
+      </div>
+
+      <hr class="card__divider">
+
+      <div class="card__creator">
+        <img class="card__avatar" src="./images/image-avatar.png" alt="Jules Wyvern avatar">
+        <p class="card__creator-text">Creation of <span>Jules Wyvern</span></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
